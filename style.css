@@ -1,0 +1,296 @@
+CSS 
+/* ==========================================================================
+   North Star Bakery - Style Sheet (style.css)
+   Designed for Touchstone 3: Visual Design and Responsive Layout
+   ========================================================================== */
+
+/* 1. Design Variables & Base Resets */
+:root {
+    --primary-color: #4e3629;      /* Dark Warm Cocoa Brown */
+    --secondary-color: #d4a373;    /* Soft Warm Gold/Amber */
+    --background-color: #fefae0;   /* Light Buttercream Cream */
+    --text-color: #2b1d15;         /* Deep Roast Coffee Brown (for text contrast) */
+    --white: #ffffff;
+    --border-radius: 6px;
+    --font-heading: 'Georgia', serif;
+    --font-body: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    padding: 1rem;
+}
+
+/* 2. Typography & Core Elements */
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 2.2rem;
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.8rem;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 0.3rem;
+    margin-top: 2rem;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin-top: 1.5rem;
+}
+
+p {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+}
+
+ul {
+    margin-bottom: 1.5rem;
+    padding-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+/* 3. Header & Global Navigation (Mobile-First Layout using Flexbox) */
+header {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+header img {
+    max-width: 120px;
+    height: auto;
+    margin-bottom: 1rem;
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-style: italic;
+    color: #6a4f3b;
+    margin-bottom: 1rem;
+}
+
+/* Mobile-first navigation - vertical stacks for touch targets */
+nav ul {
+    list-style-type: none;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column; 
+    gap: 0.5rem;
+    margin-bottom: 0;
+}
+
+nav a {
+    display: block;
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: bold;
+    padding: 0.6rem 1rem;
+    border-radius: var(--border-radius);
+    background-color: #f7f5eb;
+    transition: all 0.3s ease;
+}
+
+nav a:hover, nav a:focus {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    outline: none;
+}
+
+/* 4. Layout Main Content Sections */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+section {
+    background-color: var(--white);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+article {
+    border-left: 4px solid var(--secondary-color);
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* 5. Media & Figures */
+figure {
+    margin: 1.5rem auto;
+    text-align: center;
+    max-width: 100%;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+    border: 3px solid var(--secondary-color);
+}
+
+figcaption {
+    font-size: 0.95rem;
+    font-style: italic;
+    margin-top: 0.5rem;
+    color: #555;
+}
+
+picture img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
+    margin: 1rem 0;
+}
+
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1.5rem auto;
+    border-radius: var(--border-radius);
+    border: 1px solid #ccc;
+}
+
+/* 6. Contact Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+fieldset {
+    border: 2px solid var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+}
+
+legend {
+    font-family: var(--font-heading);
+    font-weight: bold;
+    color: var(--primary-color);
+    padding: 0 0.5rem;
+    font-size: 1.2rem;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+    color: var(--primary-color);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 4px rgba(78, 54, 41, 0.4);
+}
+
+button[type="submit"] {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    margin-top: 1.5rem;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--secondary-color);
+}
+
+/* 7. Global Footer */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: var(--border-radius);
+}
+
+footer p {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   8. Media Queries for Responsive Layout (min-width: 768px)
+   ========================================================================== */
+@media (min-width: 768px) {
+    body {
+        padding: 2rem;
+    }
+
+    /* Horizontal navigation layout */
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 1.5rem;
+    }
+
+    nav a {
+        padding: 0.8rem 1.5rem;
+    }
+
+    /* Flex container side-by-side columns */
+    .flex-container {
+        display: flex;
+        gap: 2rem;
+    }
+
+    .flex-child {
+        flex: 1;
+    }
+
+    /* Form rows aligned side-by-side */
+    .form-row {
+        display: flex;
+        gap: 1.5rem;
+    }
+
+    .form-group-half {
+        flex: 1;
+    }
+}
